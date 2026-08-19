@@ -1,0 +1,33 @@
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+### Build & Distribution ###
+build/
+dist/
+*.egg-info/
+
+### Environments ###
+.venv/
+venv/
+ENV/
+env.bak/
+
+### Security - Calibration Files (包含硬體 ID 與個人資訊) ###
+# 不要上傳 calibration JSON，它們包含您的機械臂專屬 ID
+**/*.json
+
+### Camera / Video Data ###
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+frame.png
+
+### OS files ###
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Python dependencies for remote-teleop
+websockets>=12.0
+opencv-python>=4.8
+numpy>=1.24
